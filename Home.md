@@ -11,7 +11,7 @@ However, it is easy to [[extend|Extending-API]] the API and add support for any 
 
 ### Sample code
 
-[TODO]
+The usage code can be found in [this test](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/method/v3_0/members/MembersTest.kt). It is written in Kotlin though. Providing an example in Java is in my TODO list.
 
 ### Maven integration
 
