@@ -1,13 +1,13 @@
 ### General info
-MaleOrang provides access to MailChimp API [v3.0](http://developer.mailchimp.com/documentation/mailchimp/reference/overview/) methods from Java code. (It's written on [Kotlin language](https://kotlinlang.org/) itself)
+MaleOrang provides access to [MailChimp API v3.0](http://developer.mailchimp.com/documentation/mailchimp/reference/overview/) methods from Java code. It is a replacement for [ecwid-mailchimp](https://github.com/Ecwid/ecwid-mailchimp/) which has now been deprecated.
 
-Refer to the [javadoc pages](http://www.javadoc.io/doc/com.ecwid/maleorang/) to learn how to use MaleOrang.
+MaleOrang is written on [Kotlin language](https://kotlinlang.org/) and can be used with any language which runs on JVM. Refer to the [javadoc pages](http://www.javadoc.io/doc/com.ecwid/maleorang/) for details.
 
 Currently MaleOrang itself has wrappers for a limited number of MailChimp API methods, namely:
 * [Members](http://developer.mailchimp.com/documentation/mailchimp/reference/lists/members/) methods
 * [Batch Operations](http://developer.mailchimp.com/documentation/mailchimp/reference/batches/) methods
 
-However, it is very easy to [[extend|Extending-API]] the API and add support for any method you need.
+However, it is easy to [[extend|Extending-API]] the API and add support for any method you need.
 
 ### Sample code
 
