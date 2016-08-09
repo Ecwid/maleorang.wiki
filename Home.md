@@ -11,8 +11,8 @@ However, it is easy to [[extend|Extending-API]] the API and add support for any 
 
 ### Sample code
 
-[Java](https://github.com/Ecwid/maleorang/a/master/src/test/java/com/ecwid/maleorang/examples/MembersMethodsExample.java)
-[Kotlin](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/method/v3_0/members/MembersTest.kt)
+* [Java](https://github.com/Ecwid/maleorang/a/master/src/test/java/com/ecwid/maleorang/examples/MembersMethodsExample.java)
+* [Kotlin](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/method/v3_0/members/MembersTest.kt)
 
 ### Maven integration
 
