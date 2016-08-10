@@ -12,8 +12,8 @@ However, it is easy to [[extend|Extending-API]] the API and add support for any 
 ### Sample code
 
 * [Using an existing method implementation (Java)](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/examples/ExistingMethodExample.java)
-* [Using a custom method implementation (Java)](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/examples/CustomMethodExample.java)
 * [Using an existing method implementation (Kotlin)](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/method/v3_0/members/MembersTest.kt)
+* [Using a custom method implementation (Java)](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/examples/CustomMethodExample.java)
 
 ### Maven integration
 
