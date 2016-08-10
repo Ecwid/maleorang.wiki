@@ -7,7 +7,7 @@ Currently MaleOrang itself has wrappers for a limited number of MailChimp API me
 * [Members](http://developer.mailchimp.com/documentation/mailchimp/reference/lists/members/) methods
 * [Batch Operations](http://developer.mailchimp.com/documentation/mailchimp/reference/batches/) methods
 
-However, it is easy to extend the API and add support for any method you need (see the sample below).
+However, it is easy to extend the API and add support for any method you need (see the samples below).
 
 ### Sample code
 
