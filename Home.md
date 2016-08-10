@@ -15,12 +15,6 @@ However, it is easy to extend the API and add support for any method you need (s
 * [Using an existing method implementation (Kotlin)](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/method/v3_0/members/MembersTest.kt)
 * [Using a custom method implementation (Java)](https://github.com/Ecwid/maleorang/blob/master/src/test/java/com/ecwid/maleorang/examples/CustomMethodExample.java)
 
-### Maven integration
+### Build tools integration
 
-MaleOrang is accessible as maven artifact, just add the following dependency declaration to your pom:
-
-    <dependency>
-        <groupId>com.ecwid</groupId>
-        <artifactId>maleorang</artifactId>
-        <version>3.0-0.9.2</version>
-    </dependency>
+MaleOrang is accessible from [Maven Central](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.ecwid%22%20AND%20a%3A%22maleorang%22) so it can be easily integrated with your favorite build tools like Gradle or Maven.
